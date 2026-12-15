@@ -1,6 +1,6 @@
 ---
 title: "Claude 토큰을 아끼려고 로컬 LLM에 일을 나눠 맡긴 12일"
-date: 2026-12-15 18:00:00 +0900
+date: 2026-12-15 09:00:00 +0900
 categories: [LLM, 로컬추론]
 tags: [claude-code, local-llm, qwen, strata, moe, 비용]
 description: "판단은 Claude, 손은 로컬. 내 PC에 Qwen을 붙여 12일 동안 일을 나눠 본 토큰·비용·품질 기록"
