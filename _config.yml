@@ -1,0 +1,9 @@
+title: 기술 노트
+description: 홈랩, 로컬 LLM, 개발 기록
+lang: ko
+timezone: Asia/Seoul
+theme: minima
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+exclude:
+  - README.md
