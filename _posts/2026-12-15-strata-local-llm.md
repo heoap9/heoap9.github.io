@@ -76,14 +76,14 @@ description: "판단은 Claude, 손은 로컬. 내 PC에 Qwen을 붙여 12일 �
 
 Claude Code는 응답마다 사용한 토큰(입력, 캐시 쓰기, 캐시 읽기, 출력)을 대화 기록에 남긴다. 로컬 Strata도 Claude Code로 붙였기 때문에 같은 형식으로 기록이 남는다. 이걸 날짜별, 모델별로 모두 합쳤다.
 
-![하루 출력 토큰: Claude vs 로컬 Strata](/assets/img/strata/daily-output-tokens.svg)
+![하루 출력 토큰: Claude vs 로컬 Strata](/assets/img/strata/daily-output-tokens.svg?v=2)
 
 도입 후 12일(2026-12-04 ~ 12-15)의 결과는 이렇다.
 
 - 전체 출력 토큰 약 667만 개 중 **로컬이 약 412만 개(62%)**를 만들었다
 - 같은 일을 전부 Claude Opus로 했다면 API 정가로 **약 $355**였을 것을 **Claude 약 $173**으로 했다. 약 51%를 아낀 셈이다
 
-![하루 비용 (API 정가 환산)](/assets/img/strata/daily-cost.svg)
+![하루 비용 (API 정가 환산)](/assets/img/strata/daily-cost.svg?v=2)
 
 다만 이 숫자는 조심해서 읽어야 한다.
 
